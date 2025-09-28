@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luciane Gonçalves - Personal Organizer</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" href="Imagens/logo1.jpg" type="image/x-icon" />
+</head>
+<body>
+
+  <!-- LANGUAGE SWITCH -->
+  <div class="lang-switch">
+    <button data-lang="pt">🇧🇷 PT</button>
+    <button data-lang="en">🇺🇸 EN</button>
+  </div>
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="contact-mini">
+        <i class="fas fa-phone"></i> <span data-translate="phone">41 77 431 10 42</span>
+      </div>
+      <div class="social-icons">
+        <a href="https://instagram.com/lu.organizer1" target="_blank" rel="noreferrer"><i
+            class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/41774311042" target="_blank" rel="noreferrer"><i
+            class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="Imagens/logo1.jpg" alt="Logo Luciane" class="logo-img">
+        <div class="logo-text">
+          <h1>Luciane Gonçalves</h1>
+          <p data-translate="profession">Personal Organizer</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#sobremin" data-translate="about">Sobre Mim</a></li>
+          <li><a href="#abordagem" data-translate="approach">Minha Abordagem</a></li>
+          <li><a href="#planos" data-translate="plans">Planos</a></li>
+          <li><a href="#servicos" data-translate="services">Serviços</a></li>
+          <li><a href="#contato" data-translate="contact">Contato</a></li>
+        </ul>
+
+        <button class="mobile-btn" id="mobileBtn" aria-label="Menu">
+          <span class="burger"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: SLIDER -->
+  <section class="hero" id="home" aria-label="Banner principal">
+    <div class="slider" id="slider">
+      <div class="slide active" style="background-image:url('Imagens/banner1.jpg');"
+        data-alt="Antes"></div>
+      <div class="slide" style="background-image:url('Imagens/banner2.jpg');"
+        data-alt="Depois"></div>
+      <div class="slide" style="background-image:url('Imagens/banner3.jpg');"
+        data-alt="Depois 2"></div>
+      <div class="slide" style="background-image:url('Imagens/banner4.jpg');"
+        data-alt="Depois 2"></div>
+      <div class="slide" style="background-image:url('Imagens/banner5.jpg');"
+        data-alt="Depois 2"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <h2 class="hero-title">Luciane Gonçalves</h2>
+      <p class="hero-sub" data-translate="heroSub">Seu tempo é valioso — deixa a organização comigo e ganhe mais tempo para você!</p>
+
+      <div class="hero-ctas">
+        <a class="btn primary ripple" href="#planos" data-translate="seePlans">Conhecer Planos</a>
+        <button class="btn outline ripple" id="openGallery" data-translate="seeBeforeAfter">Ver Antes / Depois</button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number" data-target="420">0</div>
+          <div class="stat-label" data-translate="projects">Projetos</div>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label" data-translate="satisfiedClients">Clientes Satisfeitos (%)</div>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+          <div class="stat-number" data-target="7">0</div>
+          <div class="stat-label" data-translate="yearsExperience">Anos de Experiência</div>
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow left" id="prevSlide" aria-label="Slide anterior">&#10094;</button>
+    <button class="arrow right" id="nextSlide" aria-label="Próximo slide">&#10095;</button>
+
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section menu-section reveal" id="sobremin">
+    <div class="container">
+      <h2 class="section-title" data-translate="about">Sobre Mim</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-translate="aboutText1">
+            Sou uma amiga leal e tenho na família meu alicerce, minha base de equilíbrio.
+            Acredito no valor das conexões verdadeiras, no cuidado com quem amamos e na importância de viver
+            com propósito e leveza.
+          </p>
+          <p data-translate="aboutText2">
+            Apaixonada por livros de suspense e amante da organização, encontro na leitura e na arte formas de
+            inspiração e descanso. Amo cozinhar e aproveitar esses momentos ao lado das pessoas que amo.
+          </p>
+          <p data-translate="aboutText3">
+            A organização vai além do visual — transforma rotinas, traz clareza e praticidade.
+            Para mim, organizar é um caminho para viver com mais significado.
+          </p>
+        </div>
+        <div class="about-side">
+          <div class="card glass">
+            <h3 data-translate="whyChoose">Por que escolher meu serviço?</h3>
+            <ul>
+              <li data-translate="why1">Atendimento personalizado</li>
+              <li data-translate="why2">Soluções práticas e sustentáveis</li>
+              <li data-translate="why3">Manutenção simplificada</li>
+            </ul>
+            <a class="btn primary ripple" href="#contato" data-translate="scheduleConsultation">Agendar Consulta</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABORDAGEM -->
+  <section class="section" id="abordagem">
+    <div class="container">
+      <h2 class="section-title" data-translate="approach">Minha Abordagem</h2>
+      <p class="lead" data-translate="approachIntro">Minha metodologia é estruturada para transformar a organização em algo prático, elegante e duradouro:</p>
+
+      <div class="steps-grid">
+        <div class="step card">
+          <span class="icon">🔎</span>
+          <h3 data-translate="step1Title">Diagnóstico</h3>
+          <p data-translate="step1Desc">Escuto suas necessidades, estilo de vida e rotina.</p>
+        </div>
+        <div class="step card">
+          <span class="icon">📝</span>
+          <h3 data-translate="step2Title">Planejamento</h3>
+          <p data-translate="step2Desc">Crio soluções personalizadas que unem funcionalidade e beleza.</p>
+        </div>
+        <div class="step card">
+          <span class="icon">✨</span>
+          <h3 data-translate="step3Title">Execução</h3>
+          <p data-translate="step3Desc">Transformo o espaço com organização prática e elegante.</p>
+        </div>
+        <div class="step card">
+          <span class="icon">♻️</span>
+          <h3 data-translate="step4Title">Manutenção</h3>
+          <p data-translate="step4Desc">Oriento como manter tudo em ordem no dia a dia.</p>
+        </div>
+      </div>
+
+      <div class="diferenciais">
+        <h3 data-translate="diferentials">Meus Diferenciais</h3>
+        <ul>
+          <li data-translate="differential1">✔ Atendimento personalizado</li>
+          <li data-translate="differential2">✔ Soluções sustentáveis</li>
+          <li data-translate="differential3">✔ Discrição e confiança</li>
+          <li data-translate="differential4">✔ Resultados duradouros</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section class="section hours-section reveal" id="planos">
+    <div class="container">
+      <h2 class="section-title" data-translate="plans">Planos</h2>
+      <div class="plans-grid">
+        <article class="plan card glass">
+          <h3 data-translate="essentialPlan">Plano Essencial</h3>
+          <p class="muted" data-translate="essentialDesc">Consultoria individual — 2h</p>
+          <ul>
+            <li data-translate="essential1">Manual de descarte consciente</li>
+            <li data-translate="essential2">Lista de compra personalizada</li>
+            <li data-translate="essential3">Guia de organizadores</li>
+          </ul>
+          <div class="plan-footer">
+            <div class="price" data-translate="consultPrice">Sob consulta</div>
+            <a class="btn primary ripple" href="https://wa.me/41774311042" data-translate="wantThis">Quero Esse</a>
+          </div>
+        </article>
+
+        <article class="plan card glass">
+          <h3 data-translate="premiumPlan">Plano Premium - Gold</h3>
+          <p class="muted" data-translate="premiumDesc">Projeto completo & acompanhamento</p>
+          <ul>
+            <li data-translate="premium1">Visita técnica</li>
+            <li data-translate="premium2">Execução completa</li>
+            <li data-translate="premium3">Checklist de manutenção</li>
+          </ul>
+          <div class="plan-footer">
+            <div class="price" data-translate="consultPrice">Sob consulta</div>
+            <a class="btn primary ripple" href="https://wa.me/41774311042" data-translate="wantThis">Quero Esse</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS (FLIP CARDS) -->
+  <section class="section testimonials-section reveal" id="servicos">
+    <div class="container">
+      <h2 class="section-title" data-translate="services">Serviços Oferecidos</h2>
+
+      <div class="services-grid">
+        <div class="service-card" data-service="residencial" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front card glass">
+              <span class="icon">🏠</span>
+              <h3 data-translate="residentialTitle">Organização Residencial</h3>
+              <p data-translate="residentialFront">Closet, cozinha, despensa, áreas de serviço.</p>
+              <button class="btn outline ripple card-action" data-translate="more">Mais</button>
+            </div>
+            <div class="card-back card glass">
+              <h3 data-translate="residentialTitle">Organização Residencial</h3>
+              <p data-translate="residentialBack">Estratégias para máximo aproveitamento do espaço, rotinas e etiquetas para manutenção.</p>
+              <button class="btn primary ripple card-action" data-translate="hire">Contratar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-service="digital" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front card glass">
+              <span class="icon">💻</span>
+              <h3 data-translate="digitalTitle">Organização Digital</h3>
+              <p data-translate="digitalFront">Arquivos, e-mails e pastas organizados.</p>
+              <button class="btn outline ripple card-action" data-translate="more">Mais</button>
+            </div>
+            <div class="card-back card glass">
+              <h3 data-translate="digitalTitle">Organização Digital</h3>
+              <p data-translate="digitalBack">Técnicas de estrutura, nomenclatura e limpeza digital para ganhar produtividade.</p>
+              <button class="btn primary ripple card-action" data-translate="hire">Contratar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-service="treinamento" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front card glass">
+              <span class="icon">📚</span>
+              <h3 data-translate="trainingTitle">Treinamento</h3>
+              <p data-translate="trainingFront">Como manter a organização com autonomia.</p>
+              <button class="btn outline ripple card-action" data-translate="more">Mais</button>
+            </div>
+            <div class="card-back card glass">
+              <h3 data-translate="trainingTitle">Treinamento</h3>
+              <p data-translate="trainingBack">Workshops práticos e cronogramas simples de manutenção.</p>
+              <button class="btn primary ripple card-action" data-translate="hire">Contratar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-service="online" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front card glass">
+              <span class="icon">📞</span>
+              <h3 data-translate="onlineTitle">Consultoria Online</h3>
+              <p data-translate="onlineFront">Suporte e planejamento à distância.</p>
+              <button class="btn outline ripple card-action" data-translate="more">Mais</button>
+            </div>
+            <div class="card-back card glass">
+              <h3 data-translate="onlineTitle">Consultoria Online</h3>
+              <p data-translate="onlineBack">Planos personalizados e acompanhamento remoto.</p>
+              <button class="btn primary ripple card-action" data-translate="hire">Contratar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section location-section reveal" id="contato">
+    <div class="container">
+      <h2 class="section-title" data-translate="contact">Contato</h2>
+      <div class="contact-grid">
+        <div class="contact-info card glass">
+          <h3 data-translate="talkToMe">Fale comigo</h3>
+          <p><i class="fas fa-phone"></i> <span data-translate="phone">41 77 431 10 42</span></p>
+          <p><i class="fas fa-envelope"></i> <span data-translate="email">organizerluciane@gmail.com</span></p>
+          <p><i class="fas fa-map-marker-alt"></i> <span data-translate="location">Atendimento em domicílio (Lisboa e região)</span></p>
+        </div>
+
+        <form id="contactForm" class="contact-form card glass" autocomplete="off">
+          <label>
+            <span data-translate="name">Nome</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span data-translate="phone">Telefone</span>
+            <input type="tel" name="phone" required />
+          </label>
+          <label>
+            <span data-translate="message">Mensagem</span>
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <div class="form-row">
+            <button type="submit" class="btn primary ripple" data-translate="sendWhatsApp">Enviar via WhatsApp</button>
+            <button type="reset" class="btn outline ripple" data-translate="clear">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Luciane Gonçalves</h3>
+        <p data-translate="profession">Personal Organizer</p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-translate="links">Links</h4>
+        <ul>
+          <li><a href="#sobremin" data-translate="about">Sobre Mim</a></li>
+          <li><a href="#planos" data-translate="plans">Planos</a></li>
+          <li><a href="#servicos" data-translate="services">Serviços</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4 data-translate="contact">Contato</h4>
+        <p><i class="fas fa-phone"></i> <span data-translate="phone">41 77 431 10 42</span></p>
+        <p><i class="fas fa-envelope"></i> <span data-translate="email">organizerluciane@gmail.com</span></p>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small data-translate="copyright">&copy; 2025 Saomi - Todos os direitos reservados</small>
+    </div>
+  </footer>
+
+  <!-- GALLERY MODAL (ANTES / DEPOIS) -->
+  <div class="modal" id="galleryModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="closeGallery" aria-label="Fechar">&times;</button>
+      <div class="gallery-slider">
+        <button class="g-arrow left" id="gPrev">&#10094;</button>
+        <div class="g-track" id="gTrack">
+          <img src="Imagens/antesedepois1.jpg" alt="Antes 1" />
+          <img src="Imagens/antesedepois2.jpg" alt="Depois 1" />
+          <img src="Imagens/antesedepois3.jpg" alt="Depois 2" />
+        </div>
+        <button class="g-arrow right" id="gNext">&#10095;</button>
+      </div>
+      <div class="g-thumbs" id="gThumbs">
+        <img src="Imagens/antesedepois1.jpg" alt="thumb1" data-index="0" />
+        <img src="Imagens/antesedepois2.jpg" alt="thumb2" data-index="1" />
+        <img src="Imagens/antesedepois3.jpg" alt="thumb3" data-index="2" />
+      </div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
